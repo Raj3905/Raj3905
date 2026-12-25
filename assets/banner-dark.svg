@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 240" width="900" height="240" role="img" aria-labelledby="banner-dark-title banner-dark-desc">
+  <title id="banner-dark-title">Soumendra Priyadarshi Sha — AI Systems Lab (Dark)</title>
+  <desc id="banner-dark-desc">Animated AI Systems Lab dark banner for Early-Career AI Engineer Soumendra Priyadarshi Sha</desc>
+  <defs>
+    <linearGradient id="bgDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060A14"/>
+      <stop offset="55%" stop-color="#0B1324"/>
+      <stop offset="100%" stop-color="#11182E"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00E5FF"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="sweepGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00E5FF" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="gridDark" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#1E293B" stroke-width="0.7" opacity="0.55"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect x="2" y="2" width="896" height="236" rx="16"/>
+    </clipPath>
+  </defs>
+  <style>
+    .sweep { animation: scanSweep 6s ease-in-out infinite; }
+    .pulseDot { animation: dotPulse 2.2s ease-in-out infinite; }
+    .synapse { stroke-dasharray: 6 10; animation: signalFlow 2.8s linear infinite; }
+    .synapseAlt { stroke-dasharray: 5 11; animation: signalFlow 3.4s linear infinite reverse; }
+    .nodeGlow { animation: nodeBeat 3s ease-in-out infinite; }
+    .nodeGlow2 { animation: nodeBeat 3s ease-in-out 1.5s infinite; }
+    .ringOrbit { transform-origin: 760px 120px; animation: slowSpin 18s linear infinite; }
+    @keyframes scanSweep {
+      0% { transform: translateX(-280px); }
+      50% { transform: translateX(920px); }
+      100% { transform: translateX(920px); }
+    }
+    @keyframes dotPulse {
+      0%, 100% { opacity: 1; r: 4; }
+      50% { opacity: 0.45; r: 5.5; }
+    }
+    @keyframes signalFlow {
+      to { stroke-dashoffset: -64; }
+    }
+    @keyframes nodeBeat {
+      0%, 100% { opacity: 0.75; }
+      50% { opacity: 1; }
+    }
+    @keyframes slowSpin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .sweep, .pulseDot, .synapse, .synapseAlt, .nodeGlow, .nodeGlow2, .ringOrbit { animation: none; }
+    }
+  </style>
+
+  <rect x="2" y="2" width="896" height="236" rx="16" fill="url(#bgDark)" stroke="url(#accentGrad)" stroke-width="1.5"/>
+  <g clip-path="url(#cardClip)">
+    <rect x="2" y="2" width="896" height="236" fill="url(#gridDark)"/>
+    <rect class="sweep" x="0" y="0" width="220" height="240" fill="url(#sweepGrad)"/>
+  </g>
+
+  <!-- Right-side animated neural graph VFX -->
+  <g opacity="0.92">
+    <circle class="ringOrbit" cx="760" cy="120" r="76" fill="none" stroke="#1E293B" stroke-width="1.5" stroke-dasharray="10 8"/>
+    <circle cx="760" cy="120" r="54" fill="none" stroke="#38BDF8" stroke-opacity="0.22" stroke-width="1"/>
+    <!-- Synaptic connections -->
+    <line x1="650" y1="70" x2="720" y2="55" stroke="#1E3A5F" stroke-width="1.5"/>
+    <line x1="650" y1="70" x2="720" y2="120" stroke="#1E3A5F" stroke-width="1.5"/>
+    <line x1="650" y1="170" x2="720" y2="120" stroke="#1E3A5F" stroke-width="1.5"/>
+    <line x1="650" y1="170" x2="720" y2="185" stroke="#1E3A5F" stroke-width="1.5"/>
+    <line x1="720" y1="55" x2="800" y2="90" stroke="#312E81" stroke-width="1.5"/>
+    <line x1="720" y1="120" x2="800" y2="90" stroke="#1E3A5F" stroke-width="1.5"/>
+    <line x1="720" y1="120" x2="800" y2="150" stroke="#312E81" stroke-width="1.5"/>
+    <line x1="720" y1="185" x2="800" y2="150" stroke="#312E81" stroke-width="1.5"/>
+    <line x1="800" y1="90" x2="852" y2="120" stroke="#312E81" stroke-width="1.5"/>
+    <line x1="800" y1="150" x2="852" y2="120" stroke="#1E3A5F" stroke-width="1.5"/>
+
+    <!-- Animated signal pulses -->
+    <line class="synapse" x1="650" y1="70" x2="720" y2="120" stroke="#00E5FF" stroke-width="2" stroke-linecap="round"/>
+    <line class="synapseAlt" x1="650" y1="170" x2="720" y2="120" stroke="#8B5CF6" stroke-width="2" stroke-linecap="round"/>
+    <line class="synapse" x1="720" y1="120" x2="800" y2="90" stroke="#00E5FF" stroke-width="2" stroke-linecap="round"/>
+    <line class="synapseAlt" x1="720" y1="185" x2="800" y2="150" stroke="#8B5CF6" stroke-width="2" stroke-linecap="round"/>
+    <line class="synapse" x1="800" y1="90" x2="852" y2="120" stroke="#38BDF8" stroke-width="2" stroke-linecap="round"/>
+
+    <!-- Nodes -->
+    <circle class="nodeGlow" cx="650" cy="70" r="6" fill="#00E5FF"/>
+    <circle class="nodeGlow2" cx="650" cy="170" r="6" fill="#8B5CF6"/>
+    <circle class="nodeGlow2" cx="720" cy="55" r="5" fill="#38BDF8"/>
+    <circle class="nodeGlow" cx="720" cy="120" r="8" fill="#00E5FF" stroke="#0B1324" stroke-width="2"/>
+    <circle class="nodeGlow2" cx="720" cy="185" r="5" fill="#8B5CF6"/>
+    <circle class="nodeGlow" cx="800" cy="90" r="6.5" fill="#38BDF8"/>
+    <circle class="nodeGlow2" cx="800" cy="150" r="6.5" fill="#A78BFA"/>
+    <circle class="nodeGlow" cx="852" cy="120" r="7" fill="#00E5FF" stroke="#8B5CF6" stroke-width="2"/>
+  </g>
+
+  <!-- Left-side Identity & Typography -->
+  <rect x="36" y="28" width="248" height="28" rx="14" fill="#0F172A" stroke="#00E5FF" stroke-opacity="0.45" stroke-width="1"/>
+  <circle class="pulseDot" cx="54" cy="42" r="4" fill="#00E5FF"/>
+  <text x="68" y="46" fill="#7DD3FC" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.2">AI SYSTEMS LAB · @RAJ3905</text>
+
+  <text x="36" y="96" fill="#F8FAFC" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="31" font-weight="800" letter-spacing="0.4">SOUMENDRA PRIYADARSHI SHA</text>
+  <text x="36" y="128" fill="#00E5FF" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="700">Early-Career AI Engineer</text>
+  <text x="36" y="158" fill="#CBD5E1" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="500">Applied ML · Deep Learning · Computer Vision · Applied GenAI</text>
+
+  <!-- Verified Credential Pills -->
+  <rect x="36" y="182" width="194" height="30" rx="8" fill="#111C33" stroke="#334155" stroke-width="1"/>
+  <text x="48" y="201" fill="#E2E8F0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5" font-weight="600">B.Tech CSE (AI/ML) '27</text>
+
+  <rect x="242" y="182" width="186" height="30" rx="8" fill="#111C33" stroke="#334155" stroke-width="1"/>
+  <text x="254" y="201" fill="#E2E8F0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5" font-weight="600">Ex-AI Intern @ DATACOM</text>
+
+  <rect x="440" y="182" width="176" height="30" rx="8" fill="#111C33" stroke="#8B5CF6" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="452" y="201" fill="#C4B5FD" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5" font-weight="600">CGPA 8.5/10 · India</text>
+</svg>
